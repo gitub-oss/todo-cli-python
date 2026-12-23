@@ -16,3 +16,13 @@ Projet de TP Git/GitHub : application en ligne de commande pour gérer des tâch
 
 ## Tests
 - `python3 -m unittest discover -s tests`
+
+## Objectifs
+- Mettre en place un dépôt GitHub structuré avec un suivi clair par commits et une version taggée (`v1.0`).
+- Proposer un gestionnaire de tâches en ligne de commande simple, persistant et testable.
+
+## Technologies utilisées
+- Python 3 (`argparse`, `unittest`)
+- Stockage JSON local
+- Git / GitHub (commits, branches, tags/releases)
+- macOS (Terminal, Zsh)
