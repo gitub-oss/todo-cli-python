@@ -1,4 +1,4 @@
-# Gestionnaire de tâches CLI (Python)
+# Python GitHub project
 
 Projet de TP Git/GitHub : application en ligne de commande pour gérer des tâches stockées en JSON.
 
